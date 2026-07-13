@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내 인생 드라마 TOP 3</title>
+    <!-- Tailwind CSS 및 폰트 로드 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 생산환경 경고 메시지 방지용 설정 추가 -->
+    <script>
+        tailwind.config = {
+            production: true
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- 기본 스타일 지정 -->
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            background-color: #0b0b0b;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col antialiased selection:bg-neutral-800">
+
+    <!-- 헤더 영역 -->
+    <header class="border-b border-neutral-800 bg-black/80 backdrop-blur sticky top-0 z-40 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center space-x-2 text-white font-bold text-xl tracking-wider">
+                <span class="bg-white text-black px-2 py-0.5 rounded text-sm font-black mr-1">🍿</span>
+                MY WATCHA PEDIA
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium text-neutral-400">
+                <a href="#" class="hover:text-white transition">홈</a>
+                <a href="#" class="hover:text-white transition">카테고리</a>
+                <a href="#" class="text-white hover:text-white transition">내 인생 드라마</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-6 py-12">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <p class="text-xs font-bold uppercase tracking-widest text-neutral-400 mb-3">My All-Time Favorites</p>
+            <h1 class="text-4xl font-extrabold md:text-5xl tracking-tight text-white mb-4">내 인생 드라마 <span class="text-red-500">TOP 3</span></h1>
+            <p class="text-neutral-400 text-sm md:text-base leading-relaxed">
+                시간이 흘러도 마음에 깊이 머물러, 언제고 다시 꺼내 보고 싶은 세 가지 명작을 소개합니다.<br>
+                포스터에 마우스를 올리시면 공식 예고편이 자동으로 재생됩니다.
+            </p>
+        </div>
+
+        <!-- 드라마 카드 격자 레이아웃 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            
+            <!-- 카드 1: 디어 마이 프렌즈 -->
+            <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:border-neutral-700" data-id="dearmyfriends">
+                <div class="relative aspect-[2/3] w-full bg-neutral-950 overflow-hidden group video-container">
+                    <img class="w-full h-full object-cover transition duration-500 group-hover:scale-105" 
+                         src="https://web2-cf-image.cjenm.com/crop/660x950/public/share/metamng/programs/dearmyfriends-drama-poster-ko-001-83.jpg?v=1739891185" 
+                         alt="디어 마이 프렌즈 포스터">
+                    <div class="video-wrapper absolute inset-0 hidden"></div>
+                </div>
+                <div class="p-6">
+                    <div class="text-neutral-400 text-xs font-medium mb-1">tvN (2016) | 작가 노희경</div>
+                    <h2 class="text-xl font-bold tracking-tight text-white mb-3">디어 마이 프렌즈</h2>
+                    <p class="text-neutral-400 text-xs leading-relaxed mb-4 min-h-[4.5rem]">"끝나지 않았다. 여전히 살아있다"고 외치는 '황혼 청춘'들의 뜨겁고 찬란하며 눈물겨운 인생 찬가를 담은 웰메이드 감성 힐링 드라마</p>
+                    <div class="space-y-1.5 text-xs text-white pt-3 border-t border-neutral-800 mb-5">
+                        <div><span class="text-neutral-500 font-medium mr-2">구성:</span>16부작</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">주연:</span>고현정, 고두심, 김혜자</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">장르:</span>휴먼, 드라마</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">등급:</span>15세 이상 관람가</div>
+                    </div>
+                    <button class="open-modal w-full bg-neutral-800 hover:bg-neutral-700 text-white font-medium text-xs py-3 px-4 rounded-xl transition flex items-center justify-center space-x-1">
+                        <span>명대사 & 리뷰 보기</span>
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 카드 2: 미스터 션샤인 -->
+            <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:border-neutral-700" data-id="mrshunshine">
+                <div class="relative aspect-[2/3] w-full bg-neutral-950 overflow-hidden group video-container">
+                    <img class="w-full h-full object-cover transition duration-500 group-hover:scale-105" 
+                         src="https://an2-img.amz.wtchn.net/image/v2/1icxF4id6knTBu1-6iHW7A.webp?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFMk9Ea3pNREkxTnpnNE5qSXpNRE0yTWpjaWZRLlEtR3NHel9Jc0lid09iQlVQNklMLVdKOW4zTHJVVDBMOTZVLXJJR1otOUE=" 
+                         alt="미스터 션샤인 포스터">
+                    <div class="video-wrapper absolute inset-0 hidden"></div>
+                </div>
+                <div class="p-6">
+                    <div class="text-neutral-400 text-xs font-medium mb-1">tvN (2018) | 작가 김은숙</div>
+                    <h2 class="text-xl font-bold tracking-tight text-white mb-3">미스터 션샤인</h2>
+                    <p class="text-neutral-400 text-xs leading-relaxed mb-4 min-h-[4.5rem]">신미양요(1871년) 때 군함에 승선해 미국에 떨어진 한 소년이 미국 장교 신분으로 자신을 버린 조국인 조선으로 돌아와 주둔하며 겪는 아픈 운명과 사랑 이야기</p>
+                    <div class="space-y-1.5 text-xs text-white pt-3 border-t border-neutral-800 mb-5">
+                        <div><span class="text-neutral-500 font-medium mr-2">구성:</span>24부작</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">주연:</span>이병헌, 김태리</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">장르:</span>시대극, 로맨스</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">등급:</span>15세 이상 관람가</div>
+                    </div>
+                    <button class="open-modal w-full bg-neutral-800 hover:bg-neutral-700 text-white font-medium text-xs py-3 px-4 rounded-xl transition flex items-center justify-center space-x-1">
+                        <span>명대사 & 리뷰 보기</span>
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 카드 3: 멜로가 체질 -->
+            <div class="bg-neutral-900 border border-neutral-800 rounded-2xl overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:border-neutral-700" data-id="melo">
+                <div class="relative aspect-[2/3] w-full bg-neutral-950 overflow-hidden group video-container">
+                    <img class="w-full h-full object-cover transition duration-500 group-hover:scale-105" 
+                         src="https://an2-img.amz.wtchn.net/image/v2/NKyFgX9LqGz37D0CLfMAwg.webp?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMjF2WlRjMmNtbG1OMnRuZFhwaWRHOWljM2t6SW4wLkg1Z1RISGZ4emFWOUlzM1h0QlpPSlZjLVZpTGN5ZUsxSUY0Vnd5U2RTazA=" 
+                         alt="멜로가 체질 포스터">
+                    <div class="video-wrapper absolute inset-0 hidden"></div>
+                </div>
+                <div class="p-6">
+                    <div class="text-neutral-400 text-xs font-medium mb-1">JTBC (2019) | 작가 이병헌</div>
+                    <h2 class="text-xl font-bold tracking-tight text-white mb-3">멜로가 체질</h2>
+                    <p class="text-neutral-400 text-xs leading-relaxed mb-4 min-h-[4.5rem]">서른 살 삼총사의 지질하고도 통쾌한 일상과 고민, 연애를 유쾌하고 찰지게 담아낸 로맨틱 코미디 드라마</p>
+                    <div class="space-y-1.5 text-xs text-white pt-3 border-t border-neutral-800 mb-5">
+                        <div><span class="text-neutral-500 font-medium mr-2">구성:</span>16부작</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">주연:</span>천우희, 전여빈, 한지은</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">장르:</span>로맨틱 코미디</div>
+                        <div><span class="text-neutral-500 font-medium mr-2">등급:</span>15세 이상 관람가</div>
+                    </div>
+                    <button class="open-modal w-full bg-neutral-800 hover:bg-neutral-700 text-white font-medium text-xs py-3 px-4 rounded-xl transition flex items-center justify-center space-x-1">
+                        <span>명대사 & 리뷰 보기</span>
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- 푸터 영역 -->
+    <footer class="border-t border-neutral-900 bg-black py-8 text-center text-xs text-neutral-500 space-y-2">
+        <p class="italic">“예술은 우리의 영혼을 일상의 먼지로부터 씻어준다” - Pablo Picasso</p>
+        <p>&copy; 내 인생 드라마 TOP 3 아카이브. Made with Gemini by YuYerin.</p>
+    </footer>
+
+    <!-- 모달(팝업) 영역 -->
+    <div id="modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="bg-neutral-900 border border-neutral-800 rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl relative transform scale-95 transition-transform duration-300 flex flex-col md:flex-row">
+            <button id="close-modal" class="absolute top-4 right-4 z-10 text-neutral-400 hover:text-white bg-black/40 hover:bg-black/70 p-2 rounded-full transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div class="w-full md:w-2/5 aspect-[2/3] md:aspect-auto bg-black">
+                <img id="modal-img" class="w-full h-full object-cover" src="" alt="드라마 배너 이미지">
+            </div>
+            <div class="w-full md:w-3/5 p-6 md:p-8 flex flex-col justify-center">
+                <div id="modal-meta" class="text-sm text-neutral-400 font-medium mb-1">드라마 정보</div>
+                <h2 id="modal-title" class="text-3xl font-bold tracking-tight text-white mb-8">드라마 제목</h2>
+                
+                <div class="space-y-6 mb-8">
+                    <div>
+                        <h4 class="text-sm font-bold uppercase tracking-wider text-neutral-500 mb-2">My Favorite Line (명대사)</h4>
+                        <p id="modal-quote" class="text-neutral-200 italic font-medium leading-relaxed bg-neutral-950 p-3 rounded-xl border border-neutral-800" style="font-size: 18px;">"명대사 영역"</p>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold uppercase tracking-wider text-neutral-500 mb-2">My Review (인생작인 이유)</h4>
+                        <p id="modal-review" class="text-neutral-300 leading-relaxed" style="font-size: 16px;">리뷰 영역</p>
+                    </div>
+                </div>
+
+                <div class="pt-6 border-t border-neutral-800 text-xs">
+                    <div><h4 class="text-sm font-bold uppercase tracking-wider text-neutral-500 mb-2">추천 계절</h4><div class="mt-2"><span id="modal-season" class="text-neutral-300 font-medium" style="font-size: 15px;">계절</span></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 인터랙션 스크립트 -->
+    <script>
+        const dramaData = {
+            dearmyfriends: {
+                title: "디어 마이 프렌즈",
+                meta: "tvN (2016) | 작가 노희경",
+                img: "https://web2-cf-image.cjenm.com/crop/660x950/public/share/metamng/programs/dearmyfriends-drama-poster-ko-001-83.jpg?v=1739891185",
+                video: "https://www.youtube.com/embed/12eKxOir2Bs?enablejsapi=1&mute=1&autoplay=1&rel=0",
+                quote: "우리는 모두 시한부⋯ 오늘 지금 이 순간이 자신들에게는 가장 젊은 한때더라고.",
+                review: "노희경 작가님 특유의 가슴을 후벼파는 통찰력이 돋보이는 작품입니다. 부모님의 말과 행동을 이해하게 해주고, 여전히 그들도 뜨거운 청춘임을 깨닥게 해줍니다. 삶의 소중함을 일깨워준 영원한 인생 드라마입니다.",
+                season: "가을🍂"
+            },
+            mrshunshine: {
+                title: "미스터 션샤인",
+                meta: "tvN (2018) | 작가 김은숙",
+                img: "https://an2-img.amz.wtchn.net/image/v2/1icxF4id6knTBu1-6iHW7A.webp?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXlMM04wYjNKbEwybHRZV2RsTHpFMk9Ea3pNREkxTnpnNE5qSXpNRE0yTWpjaWZRLlEtR3NHel9Jc0lid09iQlVQNklMLVdKOW4zTHJVVDBMOTZVLXJJR1otOUE=",
+                video: "https://www.youtube.com/embed/pHY8AdAZg4g?enablejsapi=1&mute=1&autoplay=1&rel=0",
+                quote: "잘 가요, 동지들. 독립된 조국에서 See you again.",
+                review: "영상미, 연출, 서사, 연기력까지 모든 박자가 예술의 경지에 오른 대작입니다. 아픈 역사 속에서 피어난 슬프고도 찬란한 사랑 이야기와 모두가 주인공이었던 의병들의 서사가 오래도록 남습니다.",
+                season: "겨울❄️"
+            },
+            melo: {
+                title: "멜로가 체질",
+                meta: "JTBC (2019) | 작가 이병헌",
+                img: "https://an2-img.amz.wtchn.net/image/v2/NKyFgX9LqGz37D0CLfMAwg.webp?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKdmNIUnpJanBiSW1SZk5Ea3dlRGN3TUhFNE1DSmRMQ0p3SWpvaUwzWXhMMjF2WlRjMmNtbG1OMnRuZFhwaWRHOWljM2t6SW4wLkg1Z1RISGZ4emFWOUlzM1h0QlpPSlZjLVZpTGN5ZUsxSUY0Vnd5U2RTazA=",
+                video: "https://www.youtube.com/embed/PQjqxJgXqyU?enablejsapi=1&mute=1&autoplay=1&rel=0",
+                quote: "상대를 알아간다는 것 또한 어쩌면 변수의 연속. 사랑은 결국 변수와의 싸움...",
+                review: "방황하는 서른의 일상을 찰지고 유쾌하게 그려낸 로맨틱 코미디입니다. 이병헌 감독 특유의 말맛이 살아있는 명대사 제조 드라마로, 가볍게 웃으며 보다가도 어느덧 위로를 받는 밝고 따뜻한 작품입니다.",
+                season: "봄🌱"
+            }
+        };
+
+        const modal = document.getElementById('modal');
+        const modalContent = modal.querySelector('.bg-neutral-900');
+        const closeModalBtn = document.getElementById('close-modal');
+        
+        // 영상 재생 및 호버 로직 (음소거 버튼 관련 코드 제거)
+        document.querySelectorAll('.video-container').forEach(container => {
+            const card = container.closest('[data-id]');
+            const id = card.getAttribute('data-id');
+            const data = dramaData[id];
+            
+            const wrapper = container.querySelector('.video-wrapper');
+
+            container.addEventListener('mouseenter', () => {
+                wrapper.innerHTML = `<iframe class="w-full h-full absolute inset-0 pointer-events-none" src="${data.video}&autoplay=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+                wrapper.classList.remove('hidden');
+            });
+
+            container.addEventListener('mouseleave', () => {
+                wrapper.innerHTML = '';
+                wrapper.classList.add('hidden');
+            });
+        });
+
+        // 모달 데이터 바인딩
+        document.querySelectorAll('.open-modal').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const card = btn.closest('[data-id]');
+                const id = card.getAttribute('data-id');
+                const data = dramaData[id];
+
+                document.getElementById('modal-img').src = data.img;
+                document.getElementById('modal-img').alt = data.title + " 포스터";
+                document.getElementById('modal-title').innerText = data.title;
+                document.getElementById('modal-meta').innerText = data.meta;
+                document.getElementById('modal-quote').innerText = `"${data.quote}"`;
+                document.getElementById('modal-review').innerText = data.review;
+                document.getElementById('modal-season').innerText = data.season;
+
+                modal.classList.remove('opacity-0', 'pointer-events-none');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            });
+        });
+
+        const hideModal = () => {
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+        };
+
+        closeModalBtn.addEventListener('click', hideModal);
+        modal.addEventListener('click', (e) => { if (e.target === modal) hideModal(); });
+        window.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideModal(); });
+    </script>
+</body>
+</html>
